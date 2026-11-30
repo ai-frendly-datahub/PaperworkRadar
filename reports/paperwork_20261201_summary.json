@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-01",
+  "category": "paperwork",
+  "article_count": 200,
+  "source_count": 9,
+  "matched_count": 200,
+  "top_entities": [
+    {
+      "name": "PaperworkGeneral",
+      "count": 2847
+    },
+    {
+      "name": "Registration",
+      "count": 251
+    },
+    {
+      "name": "TaxDocs",
+      "count": 46
+    },
+    {
+      "name": "DigitalGov",
+      "count": 39
+    },
+    {
+      "name": "Visa",
+      "count": 25
+    },
+    {
+      "name": "Deadline",
+      "count": 23
+    }
+  ],
+  "sources": {
+    "FedScoop": 1,
+    "GOV.UK Forms Search": 30,
+    "GOV.UK HMRC": 29,
+    "UK Legislation New": 11,
+    "GOV.UK Home Office": 9,
+    "UK Visas and Immigration": 4,
+    "UK Land Registry": 9,
+    "Federal Register Documents": 71,
+    "Federal Register Forms Focus": 36
+  },
+  "generated_at": "2026-11-30T20:31:17.348584+00:00"
+}
